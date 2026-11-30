@@ -1,5 +1,5 @@
-VERSION NUEVA = 1.6
-DESCARGA = https://github.com/edgarescurraaux-rgb/suite-versiones/releases/download/v1.6/SuiteExpress.exe
-HUELLA = 09a6eb9bfacb7a530c1b01f3188e6b5938231f6f034b42559a986e2bf2739579
-PUBLICADO = 17/11/2026 15:28
-NOTAS = ARRELO DE BUG DEL SECTOR DE PREMIOS
+VERSION NUEVA = 1.7
+DESCARGA = https://github.com/edgarescurraaux-rgb/suite-versiones/releases/download/v1.7/SuiteExpress.exe
+HUELLA = d835e1f49bfc5e5cd757f4a9210a7c7de41d61b611cc3a010eacd9631da33ab0
+PUBLICADO = 30/11/2026 12:09
+VERSION MINIMA = 1.7
