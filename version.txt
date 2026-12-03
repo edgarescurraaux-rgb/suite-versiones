@@ -1,5 +1,6 @@
-VERSION NUEVA = 1.7
-DESCARGA = https://github.com/edgarescurraaux-rgb/suite-versiones/releases/download/v1.7/SuiteExpress.exe
-HUELLA = d835e1f49bfc5e5cd757f4a9210a7c7de41d61b611cc3a010eacd9631da33ab0
-PUBLICADO = 30/11/2026 12:09
-VERSION MINIMA = 1.7
+VERSION NUEVA = 1.8
+DESCARGA = https://github.com/edgarescurraaux-rgb/suite-versiones/releases/download/v1.8/SuiteExpress.exe
+HUELLA = a06217da29ad3eb94aadf2f584d68888ce42773a080536f0c8d998de3df28e35
+PUBLICADO = 03/12/2026 12:59
+VERSION MINIMA = 1.8
+NOTAS = Se mejoro el sistema de inventario
