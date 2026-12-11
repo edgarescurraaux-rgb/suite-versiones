@@ -1,6 +1,6 @@
-VERSION NUEVA = 1.8
-DESCARGA = https://github.com/edgarescurraaux-rgb/suite-versiones/releases/download/v1.8/SuiteExpress.exe
-HUELLA = a06217da29ad3eb94aadf2f584d68888ce42773a080536f0c8d998de3df28e35
-PUBLICADO = 03/12/2026 12:59
+VERSION NUEVA = 1.9
+DESCARGA = https://github.com/edgarescurraaux-rgb/suite-versiones/releases/download/v1.9/SuiteExpress.exe
+HUELLA = 2aa2747bad471d3016e9a821be3f25c08c1e6ac06fb8722bd2f507db4c846f1e
+PUBLICADO = 11/12/2026 12:10
 VERSION MINIMA = 1.8
-NOTAS = Se mejoro el sistema de inventario
+NOTAS = Novedades Incentivos en guaraníes: además de toneladas y distribución, ahora un incentivo también se puede medir en guaraníes. Cuenta la venta neta sin IVA, o sea facturas menos notas de crédito. El objetivo se carga en «Objetivos por vendedor» (por ejemplo 15.000.000). En el informe y en Telegram aparece cuánto le falta vender por día a cada vendedor. Incentivos compartidos entre supervisoras: los incentivos que carga cualquiera, con sus objetivos, aparecen solos en todas las PC por internet. Usan la misma conexión de Averiados y Vencidos, así que no hay que configurar nada nuevo. Para ver si está al día, o para actualizar a mano, entrá en Vendedores › Ajustes › «Traer y mandar ahora». Planilla de incentivos: en la planilla de Google se pueden ver todos los incentivos, con un renglón por vendedor y sus objetivos. Solo es para mirar: los cambios se hacen en la Suite
