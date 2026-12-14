@@ -1,0 +1,10 @@
+# Permisos de Suite Express (lo escribe el Publicador). Solo códigos y roles.
+ROL general = *
+ROL supervisor = inicio, datos, gerencia, vendedores, clientes, comprobantes, rutas
+ROL facturacion = inicio, datos, precios, comprobantes, rutas
+PC-1A24F0 = general
+PC-347E71 = facturacion
+PC-68E1FF = general
+PC-693FF3 = supervisor
+PC-AFD018 = supervisor
+SIN ROL = inicio
