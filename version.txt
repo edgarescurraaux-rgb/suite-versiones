@@ -1,6 +1,5 @@
-VERSION NUEVA = 1.10
-DESCARGA = https://github.com/edgarescurraaux-rgb/suite-versiones/releases/download/v1.10/SuiteExpress.exe
-HUELLA = afa104ed8de7c0f152c13394e238177318ef227b2464c3273747353ca8909f0a
-PUBLICADO = 14/12/2026 12:04
-VERSION MINIMA = 1.10
-NOTAS = - Logo nuevo: E blanca sobre fondo azul, raya del medio verde y 3 líneas de velocidad. - Un solo logo para toda la Suite: cartel de inicio, menú de la izquierda, ícono de las ventanas, ícono del .exe y acceso directo, instalador y Suite clásica. - El cartel de inicio y el menú ya no muestran «SE». - El logo está dibujado en estilo_qt.py (LOGO_SVG) y en suite.py (crear_logo): si se cambia uno, cambiar el otro. - Los programas con ícono propio (siglas) y el bot de ruteo no cambian.
+VERSION NUEVA = 1.11
+DESCARGA = https://github.com/edgarescurraaux-rgb/suite-versiones/releases/download/v1.11/SuiteExpress.exe
+HUELLA = 2e3117ed232e9813b69f8d4287b20df4c5249cf02468125d2ad87bbd28af219c
+PUBLICADO = 17/12/2026 13:34
+VERSION MINIMA = 1.11
